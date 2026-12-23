@@ -1,0 +1,66 @@
+[
+    {
+       "id":1,
+       "name": "cola",
+       "price": 40,
+       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn-wUOfkZR28VyojqXUFBtRvYNEkFkmCZSgp3NTlYYwgQkd-3FDEE7nWE2&s=10"
+    },
+    {
+        "id":2,
+        "name": "pepsi",
+        "price": 36,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNJ47au6h-PXNKoTF3uX0mcqShc1I4GBBIUBXpvX7pdlhGvThYXJi8WgU&s=10"
+
+    },
+    {
+        "id":3,
+        "name": "est cola",
+        "price": 30,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgsWuX8eaZSFNjNsnvnbnj-_13EZsproJBRhu4SB94Rw&s=10"
+    },
+    {
+        "id":4,
+        "name": "Fanta",
+        "price": 29,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWfSuLC6ZoM9_3ifC4nXxwK3FHl_jyd5unOY9D6MsA8hh273r4k7pHxuk&s=10"
+    },
+    {
+        "id":5,
+        "name": "Ichitan",
+        "price": 20,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdoOtCzL5X_cZ2r-m0IjPouwdipyuF-SIwU7xMB__aXhG06zpyKiXfz1iG&s=10"
+    },
+    {
+        "id":6,
+        "name": "Handsome",
+        "price": 20,
+        "image": "https://www.tcp.com/storage/content/product/functional-drink/mansome/mansome-1.webp"
+
+
+    },
+    {
+        "id":7,
+        "name": "Water",
+        "price": 5,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHNFY3TZnqmv1kn-CSJJ-8Fwm2EBxH5jUFbhh5J8awRZ2kpp6FsWDdElEa&s=10"
+    },
+    {
+        "id":8,
+        "name": "Yen Yen",
+        "price": 15,
+        "image": "https://3auntiesthaimarket.com/cdn/shop/files/image_15816fbf-2321-4f10-9915-6f0842ce3ed9-removebg-preview_500x.png?v=1748964853"
+    },
+    {
+        "id":9,
+        "name": "Gbeat",
+        "price": 20,
+        "image": "https://drink-space.com/wp-content/uploads/2023/11/gbeat123.webp"
+    },
+    {
+        "id":10,
+        "name": "Big cola",
+        "price": 50,
+        "image": "https://down-th.img.susercontent.com/file/sg-11134201-8258w-mr7xb2g0kxsc30"
+    }
+
+]
